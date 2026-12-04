@@ -13,6 +13,12 @@ Information Systems student at Damietta University (Faculty of Computers & AI). 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Problem Solving](https://img.shields.io/badge/Problem_Solving-22d3ee?style=for-the-badge)
 
+## Currently
+
+- 🔭 Working on: Smart Parking System — my Software Engineering course project (ASP.NET Core MVC)
+- 🌱 Learning: Machine Learning (scikit-learn) and ASP.NET Core
+- 💬 Ask me about: Python, C#, databases, problem solving
+
 ## Featured projects
 
 | Project | What it is |
