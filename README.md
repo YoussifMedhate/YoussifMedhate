@@ -17,15 +17,8 @@ Information Systems student at Damietta University (Faculty of Computers & AI). 
 
 | Project | What it is |
 |---|---|
-| [SmartParkingSystem](https://github.com/YoussifMedhate/SmartParkingSystem) | Parking reservation and management platform, ASP.NET Core MVC |
-| [Library-Management-System](https://github.com/YoussifMedhate/Library-Management-System) | Python/Tkinter desktop app plus a FastAPI REST API with JWT auth on one SQLite backend |
-
-## GitHub stats
-
-<p>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YoussifMedhate&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussifMedhate&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+| [SmartParkingSystem](https://github.com/YoussifMedhate/SmartParkingSystem) | Parking reservation and management platform, ASP.NET Core MVC (fork of sarabajric/SmartParkingSystem) |
+| [Library-Management-System](https://github.com/YoussifMedhate/Library-Management-System) | Python/Tkinter desktop app plus a FastAPI REST API with JWT auth on one SQLite backend (fork of Mona-nezar/Library-Management-System) |
 
 ## Contribution calendar
 
