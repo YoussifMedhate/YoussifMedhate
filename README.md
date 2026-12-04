@@ -1,0 +1,39 @@
+<p align="center"><img src="banner.svg" alt="Youssif Medhate" width="100%"></p>
+
+## About
+
+Information Systems student at Damietta University (Faculty of Computers & AI). I build backend systems, desktop tools and bots, and I enjoy problem solving and working with databases. I am working toward ASP.NET Core and machine learning.
+
+## Tech stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=py,cpp,cs,dotnet,fastapi,mysql,sqlite,git,vscode&theme=dark" alt="Tech stack"/>
+</p>
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-22d3ee?style=for-the-badge)
+
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| [SmartParkingSystem](https://github.com/YoussifMedhate/SmartParkingSystem) | Parking reservation and management platform, ASP.NET Core MVC |
+| [Library-Management-System](https://github.com/YoussifMedhate/Library-Management-System) | Python/Tkinter desktop app plus a FastAPI REST API with JWT auth on one SQLite backend |
+
+## GitHub stats
+
+<p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YoussifMedhate&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussifMedhate&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+## Contribution calendar
+
+<img src="https://raw.githubusercontent.com/YoussifMedhate/YoussifMedhate/output/metrics.isocalendar.svg" alt="Contribution calendar" width="100%"/>
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YoussifMedhate/YoussifMedhate/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/YoussifMedhate/YoussifMedhate/output/github-snake.svg">
+</picture>
