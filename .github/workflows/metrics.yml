@@ -20,4 +20,4 @@ jobs:
           plugin_isocalendar_duration: full-year
           config_timezone: Africa/Cairo
           config_display: large
-          committer_branch: output
+          committer_branch: metrics
