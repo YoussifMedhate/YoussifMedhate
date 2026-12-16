@@ -15,7 +15,7 @@ Information Systems student at Damietta University (Faculty of Computers & AI). 
 
 ## Currently
 
-- 🔭 Working on: Smart Parking System — my Software Engineering course project (ASP.NET Core MVC)
+- 🔭 Building: **Masar**, a learning tracker with a Flutter desktop app, a C#/Avalonia desktop version and an Android app
 - 🌱 Learning: Machine Learning (scikit-learn) and ASP.NET Core
 - 💬 Ask me about: Python, C#, databases, problem solving
 
